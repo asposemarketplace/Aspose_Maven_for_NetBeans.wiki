@@ -18,11 +18,11 @@ This plugin is also available on the NetBeans Plugin Portal Update Center. For c
 
 1.  Use '**Tools** &gt; **Plugins**' action from the NetBeans IDE main menu
 2.  Click '**Available** **Plugins**' Tab and type 'aspose' in search box. As shown below:![](http://i.imgur.com/iBS2q3f.png)
-3.  Select '**Aspose Maven Project Wizard**' plugin and click ** Install**
+3.  Select '**Aspose Maven Project Wizard**' plugin and click **Install**
 4.  Accept license agreement - MIT License for this plugin and Click **Install** as shown below:![](http://i.imgur.com/k6Qsj2B.png)
 5.  This will trigger installation of the plugin and you may be asked to '**Continue**' and also '**Finish**' the installation after which you can start using the plugin in NetBeans IDE without any restarts.![](http://i.imgur.com/qoX7KOg.png)
 
-The Plugin will introduce a new project type &ndash; ![ Aspose API for Java Integration with Jetbrains IDE](https://camo.githubusercontent.com/b360643e823e0236ed55e2ae5a8de8e9c970ee92/687474703a2f2f692e696d6775722e636f6d2f70537a58656f772e706e67 "Aspose API for Java Integration with Jetbrains IDE")**Aspose Maven Project** &ndash; inside '**Maven' **category on New Project (Wizards) dialog in NetBeans, which will allow you to create Aspose Maven based Java projects inside the IDE.
+The Plugin will introduce a new project type &ndash; ![ Aspose API for Java Integration with Jetbrains IDE](https://camo.githubusercontent.com/b360643e823e0236ed55e2ae5a8de8e9c970ee92/687474703a2f2f692e696d6775722e636f6d2f70537a58656f772e706e67 "Aspose API for Java Integration with Jetbrains IDE")**Aspose Maven Project** &ndash; inside '**Maven**' category on New Project (Wizards) dialog in NetBeans, which will allow you to create Aspose Maven based Java projects inside the IDE.
 
 ## ![ Aspose API for Java Integration with Jetbrains IDE](https://camo.githubusercontent.com/0f4e42aa75ced964d24cf4332a8dfc5f208d882f/687474703a2f2f692e696d6775722e636f6d2f724a67775a73462e706e67 "Aspose API for Java Integration with Jetbrains IDE")Aspose Maven Project
 
