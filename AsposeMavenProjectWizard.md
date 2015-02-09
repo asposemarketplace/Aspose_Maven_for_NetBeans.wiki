@@ -48,5 +48,3 @@ Thanks to&nbsp;[Aspose Maven Project wizard](http://plugins.netbeans.org/plugin/
 Now the created Aspose maven based project is ready to be enhanced as per your project's development needs inside the NetBeans IDE !
 
 &nbsp;
-
-![Aspose your file format experts](http://i.imgur.com/IB3pzFP.jpg "Aspose your file format experts")
