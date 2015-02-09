@@ -28,11 +28,11 @@ The Plugin will introduce a new project type &ndash; ![ Aspose API for Java Inte
 
 The Wizard allows developers to create Maven based project for using Aspose APIs inside NetBeans IDE. The desired [Aspose APIs](http://www.aspose.com/java/total-component.aspx) can be selected on wizards steps to include the maven dependencies in your creating maven based project
 
-1.  Select **New Project** from NetBeans **File **menu
-2.  Under **Maven **category of Wizards, select '**Aspose Maven Project'**
+1.  Select **New Project** from NetBeans **File** menu
+2.  Under **Maven** category of Wizards, select '**Aspose Maven Project**'
 3.  Click **Next**.![](http://i.imgur.com/Y7Kbw78.png)
 4.  Provide a **Project Name** and **Location** just like when creating any Java application.
-5.  Also provide **Group Id, Artifact Id, ****Version** and **Package** (optional field) for your maven project and click ** Next**.![](http://i.imgur.com/Y6Lb8dU.png)
+5.  Also provide **Group Id, Artifact Id, Version** and **Package** (optional field) for your maven project and click ** Next**.![](http://i.imgur.com/Y6Lb8dU.png)
 6.  Select **Aspose API(s)** from the list.![](http://i.imgur.com/v74ld9R.png)
 7.  Click **Finish**.
  This will retrieve the selected Aspose APIs latest maven dependencies references from [Aspose Cloud Maven Repository](http://maven.aspose.com/artifactory/webapp/home.html?0).![](http://i.imgur.com/PAnyD8t.png)
