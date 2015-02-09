@@ -8,7 +8,7 @@ This is another NetBeans Plugin released by [Aspose pty ltd](http://www.aspose.c
 
  The creating Maven project will always contain the selected APIs latest available version maven dependencies from [Aspose Cloud Maven Repository](http://maven.aspose.com/artifactory/webapp/home.html?0).
 
-*   **[How to use Aspose Maven Project Wizard on NetBeans ...](https://sourceforge.net/p/asposemavenfornetbeans/wiki/AsposeMavenProjectWizard/)**
+*   **[How to use Aspose Maven Project Wizard on NetBeans ...](https://github.com/asposemarketplace/Aspose_Maven_for_NetBeans/wiki/AsposeMavenProjectWizard)**
 
 *   **[How to configure Aspose Cloud Maven Repository in your existing maven projects and work with Aspose APIs ...](https://asposemavennetbeans.codeplex.com/wikipage?title=existingmaven "existingmaven")**
 
