@@ -12,7 +12,7 @@ This is another NetBeans Plugin released by [Aspose pty ltd](http://www.aspose.c
 
 *   **[How to configure Aspose Cloud Maven Repository in your existing maven projects and work with Aspose APIs ...](https://asposemavennetbeans.codeplex.com/wikipage?title=existingmaven "existingmaven")**
 
-*   [Latest Release - Ver 1.0](https://sourceforge.net/p/asposemavenfornetbeans/wiki/LatestVer/ "latestversion")
+*   **[Latest Release - Ver 1.0](https://sourceforge.net/p/asposemavenfornetbeans/wiki/LatestVer/ "latestversion")**
 
 ## How to configure source code of Aspose Maven Project Wizard
 
