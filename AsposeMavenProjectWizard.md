@@ -49,4 +49,4 @@ Now the created Aspose maven based project is ready to be enhanced as per your p
 
 &nbsp;
 
-&nbsp;
+![Aspose your file format experts](http://i.imgur.com/IB3pzFP.jpg "Aspose your file format experts")
