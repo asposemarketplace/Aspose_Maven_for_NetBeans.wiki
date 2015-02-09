@@ -14,7 +14,7 @@ The plugin supports the following formats through Aspose Java APIs:
 * Microsoft Visio Drawings (VSD)
 * Microsoft Project Management (MPP)
 
- **Seemless integration of following Aspose API's maven dependencies is supported by the plugin:**
+### Seemless integration of following Aspose API's maven dependencies is supported by the plugin:
 
 ###![aspose words for java Aspose for Maven   Aspose Cloud Maven Repository](http://www.aspose.com/App_Themes/V2/images/productLogos/Java/aspose_words-for-java.jpg "Aspose for Maven   Aspose Cloud Maven Repository")**Aspose.Words for Java**
 ###![aspose cells for java Aspose for Maven   Aspose Cloud Maven Repository](http://www.aspose.com/App_Themes/V2/images/productLogos/Java/aspose_cells-for-java.jpg "Aspose for Maven   Aspose Cloud Maven Repository")**Aspose.Cells for Java**
