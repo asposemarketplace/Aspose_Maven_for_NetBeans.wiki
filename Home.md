@@ -27,6 +27,8 @@ Below simple steps will smoothly lead to successful configuration of Aspose Mave
 
 *   [Download Aspose Maven for NetBeans for Manual Installation](http://plugins.netbeans.org/plugin/57279)
 
+*   [Video tutorial on "Aspose Maven Project Wizard" for NetBeans IDE](http://youtu.be/AgKrSMj3o7A)
+
 *   [Aspose Maven for JetBrains](http://goo.gl/hQgJps "Aspose Maven Project Wizard for JetBrains") (IntelliJ IDEA Plugin)
 
 *   [Download Aspose Maven for JetBrains for Manual Installation](https://plugins.jetbrains.com/plugin/7612?pr=idea_ce)
